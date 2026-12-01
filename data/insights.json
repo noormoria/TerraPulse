@@ -1,12 +1,12 @@
 {
   "version": 1,
   "status": "ready",
-  "generated_at_utc": "2026-11-30T17:00:23.322349+00:00",
+  "generated_at_utc": "2026-12-01T23:57:43.634308+00:00",
   "source": "USGS FDSN Event Catalog",
   "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
   "methodology": {
-    "start_utc": "2025-11-30",
-    "end_exclusive_utc": "2026-11-30",
+    "start_utc": "2025-12-01",
+    "end_exclusive_utc": "2026-12-01",
     "reference_window_days": 365,
     "baseline_weeks": 52,
     "min_magnitude": 4.5,
@@ -19,16 +19,12 @@
     "caveat": "Retrospective geographic clusters, not future earthquake locations or hazard assessments. Data can be revised by USGS."
   },
   "summary": {
-    "total_events": 7820,
+    "total_events": 7853,
     "mean_magnitude": 4.82,
     "max_magnitude": 7.8,
     "median_depth_km": 10.0
   },
   "daily_last_30d": [
-    {
-      "date": "2026-10-31",
-      "count": 20
-    },
     {
       "date": "2026-11-01",
       "count": 28
@@ -63,11 +59,11 @@
     },
     {
       "date": "2026-11-09",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-11-10",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-11-11",
@@ -75,7 +71,7 @@
     },
     {
       "date": "2026-11-12",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-11-13",
@@ -123,7 +119,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 11
+      "count": 14
     },
     {
       "date": "2026-11-25",
@@ -143,292 +139,296 @@
     },
     {
       "date": "2026-11-29",
-      "count": 13
+      "count": 14
+    },
+    {
+      "date": "2026-11-30",
+      "count": 37
     }
   ],
   "magnitude_distribution": [
     {
       "range": "4.5–4.9",
-      "count": 5792
+      "count": 5809
     },
     {
       "range": "5.0–5.9",
-      "count": 1885
+      "count": 1898
     },
     {
       "range": "6.0–6.9",
-      "count": 128
+      "count": 130
     },
     {
       "range": "7.0+",
-      "count": 15
+      "count": 16
     }
   ],
   "weekly_baseline": {
-    "recent_7d": 83,
-    "baseline_median_7d": 139.0,
-    "baseline_p90_7d": 219.9,
+    "recent_7d": 108,
+    "baseline_median_7d": 141.0,
+    "baseline_p90_7d": 205.3,
     "baseline_weeks": 52,
     "above_baseline_p90": false,
     "weekly_series": [
       {
-        "week_start": "2025-11-24",
-        "count": 117
+        "week_start": "2025-11-25",
+        "count": 118
       },
       {
-        "week_start": "2025-12-01",
-        "count": 137
+        "week_start": "2025-12-02",
+        "count": 147
       },
       {
-        "week_start": "2025-12-08",
-        "count": 136
+        "week_start": "2025-12-09",
+        "count": 125
       },
       {
-        "week_start": "2025-12-15",
+        "week_start": "2025-12-16",
         "count": 134
       },
       {
-        "week_start": "2025-12-22",
-        "count": 114
-      },
-      {
-        "week_start": "2025-12-29",
-        "count": 120
-      },
-      {
-        "week_start": "2026-01-05",
-        "count": 111
-      },
-      {
-        "week_start": "2026-01-12",
-        "count": 141
-      },
-      {
-        "week_start": "2026-01-19",
-        "count": 127
-      },
-      {
-        "week_start": "2026-01-26",
-        "count": 173
-      },
-      {
-        "week_start": "2026-02-02",
-        "count": 106
-      },
-      {
-        "week_start": "2026-02-09",
-        "count": 129
-      },
-      {
-        "week_start": "2026-02-16",
-        "count": 134
-      },
-      {
-        "week_start": "2026-02-23",
-        "count": 131
-      },
-      {
-        "week_start": "2026-03-02",
-        "count": 146
-      },
-      {
-        "week_start": "2026-03-09",
-        "count": 127
-      },
-      {
-        "week_start": "2026-03-16",
-        "count": 157
-      },
-      {
-        "week_start": "2026-03-23",
-        "count": 132
-      },
-      {
-        "week_start": "2026-03-30",
-        "count": 240
-      },
-      {
-        "week_start": "2026-04-06",
-        "count": 123
-      },
-      {
-        "week_start": "2026-04-13",
-        "count": 149
-      },
-      {
-        "week_start": "2026-04-20",
-        "count": 149
-      },
-      {
-        "week_start": "2026-04-27",
-        "count": 102
-      },
-      {
-        "week_start": "2026-05-04",
-        "count": 126
-      },
-      {
-        "week_start": "2026-05-11",
-        "count": 114
-      },
-      {
-        "week_start": "2026-05-18",
-        "count": 107
-      },
-      {
-        "week_start": "2026-05-25",
-        "count": 129
-      },
-      {
-        "week_start": "2026-06-01",
-        "count": 124
-      },
-      {
-        "week_start": "2026-06-08",
-        "count": 232
-      },
-      {
-        "week_start": "2026-06-15",
-        "count": 176
-      },
-      {
-        "week_start": "2026-06-22",
-        "count": 144
-      },
-      {
-        "week_start": "2026-06-29",
-        "count": 136
-      },
-      {
-        "week_start": "2026-07-06",
-        "count": 148
-      },
-      {
-        "week_start": "2026-07-13",
-        "count": 219
-      },
-      {
-        "week_start": "2026-07-20",
-        "count": 161
-      },
-      {
-        "week_start": "2026-07-27",
-        "count": 225
-      },
-      {
-        "week_start": "2026-08-03",
-        "count": 141
-      },
-      {
-        "week_start": "2026-08-10",
-        "count": 195
-      },
-      {
-        "week_start": "2026-08-17",
-        "count": 220
-      },
-      {
-        "week_start": "2026-08-24",
-        "count": 157
-      },
-      {
-        "week_start": "2026-08-31",
-        "count": 153
-      },
-      {
-        "week_start": "2026-09-07",
-        "count": 106
-      },
-      {
-        "week_start": "2026-09-14",
-        "count": 148
-      },
-      {
-        "week_start": "2026-09-21",
-        "count": 170
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 177
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 235
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 141
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 286
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 198
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 104
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 127
-      },
-      {
-        "week_start": "2026-11-16",
+        "week_start": "2025-12-23",
         "count": 109
       },
       {
-        "week_start": "2026-11-23",
-        "count": 83
+        "week_start": "2025-12-30",
+        "count": 117
+      },
+      {
+        "week_start": "2026-01-06",
+        "count": 127
+      },
+      {
+        "week_start": "2026-01-13",
+        "count": 142
+      },
+      {
+        "week_start": "2026-01-20",
+        "count": 131
+      },
+      {
+        "week_start": "2026-01-27",
+        "count": 154
+      },
+      {
+        "week_start": "2026-02-03",
+        "count": 108
+      },
+      {
+        "week_start": "2026-02-10",
+        "count": 137
+      },
+      {
+        "week_start": "2026-02-17",
+        "count": 132
+      },
+      {
+        "week_start": "2026-02-24",
+        "count": 134
+      },
+      {
+        "week_start": "2026-03-03",
+        "count": 147
+      },
+      {
+        "week_start": "2026-03-10",
+        "count": 119
+      },
+      {
+        "week_start": "2026-03-17",
+        "count": 158
+      },
+      {
+        "week_start": "2026-03-24",
+        "count": 138
+      },
+      {
+        "week_start": "2026-03-31",
+        "count": 238
+      },
+      {
+        "week_start": "2026-04-07",
+        "count": 121
+      },
+      {
+        "week_start": "2026-04-14",
+        "count": 164
+      },
+      {
+        "week_start": "2026-04-21",
+        "count": 124
+      },
+      {
+        "week_start": "2026-04-28",
+        "count": 115
+      },
+      {
+        "week_start": "2026-05-05",
+        "count": 114
+      },
+      {
+        "week_start": "2026-05-12",
+        "count": 118
+      },
+      {
+        "week_start": "2026-05-19",
+        "count": 115
+      },
+      {
+        "week_start": "2026-05-26",
+        "count": 122
+      },
+      {
+        "week_start": "2026-06-02",
+        "count": 206
+      },
+      {
+        "week_start": "2026-06-09",
+        "count": 160
+      },
+      {
+        "week_start": "2026-06-16",
+        "count": 173
+      },
+      {
+        "week_start": "2026-06-23",
+        "count": 141
+      },
+      {
+        "week_start": "2026-06-30",
+        "count": 141
+      },
+      {
+        "week_start": "2026-07-07",
+        "count": 148
+      },
+      {
+        "week_start": "2026-07-14",
+        "count": 225
+      },
+      {
+        "week_start": "2026-07-21",
+        "count": 170
+      },
+      {
+        "week_start": "2026-07-28",
+        "count": 199
+      },
+      {
+        "week_start": "2026-08-04",
+        "count": 148
+      },
+      {
+        "week_start": "2026-08-11",
+        "count": 218
+      },
+      {
+        "week_start": "2026-08-18",
+        "count": 197
+      },
+      {
+        "week_start": "2026-08-25",
+        "count": 148
+      },
+      {
+        "week_start": "2026-09-01",
+        "count": 151
+      },
+      {
+        "week_start": "2026-09-08",
+        "count": 126
+      },
+      {
+        "week_start": "2026-09-15",
+        "count": 138
+      },
+      {
+        "week_start": "2026-09-22",
+        "count": 186
+      },
+      {
+        "week_start": "2026-09-29",
+        "count": 160
+      },
+      {
+        "week_start": "2026-10-06",
+        "count": 248
+      },
+      {
+        "week_start": "2026-10-13",
+        "count": 151
+      },
+      {
+        "week_start": "2026-10-20",
+        "count": 278
+      },
+      {
+        "week_start": "2026-10-27",
+        "count": 189
+      },
+      {
+        "week_start": "2026-11-03",
+        "count": 103
+      },
+      {
+        "week_start": "2026-11-10",
+        "count": 123
+      },
+      {
+        "week_start": "2026-11-17",
+        "count": 110
+      },
+      {
+        "week_start": "2026-11-24",
+        "count": 108
       }
     ]
   },
   "spatial": {
     "hotspots": [
       {
-        "id": 2,
-        "count": 1697,
-        "latitude": 4.063,
-        "longitude": 124.926,
+        "id": 1,
+        "count": 1699,
+        "latitude": 4.059,
+        "longitude": 124.921,
         "mean_magnitude": 4.79,
         "max_magnitude": 7.8,
-        "mean_depth_km": 46.6,
+        "mean_depth_km": 46.7,
         "example_place": "Banda Sea"
       },
       {
-        "id": 0,
+        "id": 2,
         "count": 942,
-        "latitude": -24.459,
-        "longitude": -177.339,
+        "latitude": -24.479,
+        "longitude": -177.346,
         "mean_magnitude": 4.8,
         "max_magnitude": 7.5,
-        "mean_depth_km": 172.9,
+        "mean_depth_km": 172.8,
         "example_place": "south of the Fiji Islands"
       },
       {
-        "id": 4,
-        "count": 940,
-        "latitude": 42.389,
-        "longitude": 149.702,
+        "id": 0,
+        "count": 937,
+        "latitude": 42.409,
+        "longitude": 149.705,
         "mean_magnitude": 4.82,
         "max_magnitude": 7.6,
-        "mean_depth_km": 53.3,
+        "mean_depth_km": 53.1,
         "example_place": "Izu Islands, Japan region"
       },
       {
-        "id": 7,
-        "count": 702,
-        "latitude": -16.144,
-        "longitude": 166.903,
+        "id": 5,
+        "count": 706,
+        "latitude": -16.145,
+        "longitude": 166.908,
         "mean_magnitude": 4.83,
         "max_magnitude": 7.3,
-        "mean_depth_km": 43.1,
+        "mean_depth_km": 43.5,
         "example_place": "southeast of the Loyalty Islands"
       },
       {
-        "id": 5,
+        "id": 3,
         "count": 373,
         "latitude": -4.866,
         "longitude": 148.246,
@@ -438,27 +438,37 @@
         "example_place": "185 km W of Abepura, Indonesia"
       },
       {
-        "id": 1,
-        "count": 369,
-        "latitude": 10.941,
-        "longitude": -87.4,
-        "mean_magnitude": 4.81,
+        "id": 12,
+        "count": 371,
+        "latitude": 11.008,
+        "longitude": -87.456,
+        "mean_magnitude": 4.82,
         "max_magnitude": 7.7,
-        "mean_depth_km": 27.3,
+        "mean_depth_km": 27.8,
         "example_place": "off the coast of Central America"
       },
       {
-        "id": 10,
-        "count": 203,
-        "latitude": -57.216,
-        "longitude": -26.721,
+        "id": 8,
+        "count": 204,
+        "latitude": -57.221,
+        "longitude": -26.718,
         "mean_magnitude": 4.82,
         "max_magnitude": 6.4,
-        "mean_depth_km": 53.2,
+        "mean_depth_km": 53.5,
         "example_place": "South Sandwich Islands region"
       },
       {
-        "id": 13,
+        "id": 6,
+        "count": 162,
+        "latitude": 52.186,
+        "longitude": -175.262,
+        "mean_magnitude": 4.94,
+        "max_magnitude": 7.4,
+        "mean_depth_km": 29.6,
+        "example_place": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "id": 11,
         "count": 161,
         "latitude": -3.327,
         "longitude": 102.6,
@@ -468,47 +478,37 @@
         "example_place": "193 km S of Bengkulu, Indonesia"
       },
       {
-        "id": 8,
-        "count": 138,
-        "latitude": 52.247,
-        "longitude": -173.829,
-        "mean_magnitude": 4.92,
-        "max_magnitude": 6.5,
-        "mean_depth_km": 32.9,
-        "example_place": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "id": 23,
-        "count": 136,
-        "latitude": -21.94,
-        "longitude": -68.255,
+        "id": 22,
+        "count": 135,
+        "latitude": -21.942,
+        "longitude": -68.252,
         "mean_magnitude": 4.72,
         "max_magnitude": 6.9,
-        "mean_depth_km": 130.7,
+        "mean_depth_km": 130.9,
         "example_place": "57 km W of Cafayate, Argentina"
       },
       {
-        "id": 26,
-        "count": 85,
-        "latitude": -30.507,
-        "longitude": -70.363,
-        "mean_magnitude": 4.78,
-        "max_magnitude": 6.2,
-        "mean_depth_km": 59.0,
-        "example_place": "101 km NW of Coquimbo, Chile"
-      },
-      {
-        "id": 17,
+        "id": 16,
         "count": 78,
         "latitude": 13.239,
-        "longitude": 144.913,
+        "longitude": 144.914,
         "mean_magnitude": 4.77,
         "max_magnitude": 5.8,
         "mean_depth_km": 50.3,
-        "example_place": "154 km SW of Merizo Village, Guam"
+        "example_place": "128 km SSW of Merizo Village, Guam"
+      },
+      {
+        "id": 18,
+        "count": 77,
+        "latitude": 37.314,
+        "longitude": 71.938,
+        "mean_magnitude": 4.82,
+        "max_magnitude": 6.1,
+        "mean_depth_km": 87.0,
+        "example_place": "99 km ESE of Kyzyl-Eshme, Kyrgyzstan"
       }
     ],
-    "noise_count": 706,
-    "cluster_count": 96
+    "noise_count": 700,
+    "cluster_count": 99
   }
 }
