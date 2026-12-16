@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ready",
-  "generated_at_utc": "2026-12-16T01:17:48.388041+00:00",
+  "generated_at_utc": "2026-12-16T16:01:54.975174+00:00",
   "source": "USGS FDSN Event Catalog",
   "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
   "methodology": {
@@ -19,7 +19,7 @@
     "caveat": "Retrospective geographic clusters, not future earthquake locations or hazard assessments. Data can be revised by USGS."
   },
   "summary": {
-    "total_events": 7847,
+    "total_events": 7852,
     "mean_magnitude": 4.81,
     "max_magnitude": 7.8,
     "median_depth_km": 10.0
@@ -43,7 +43,7 @@
     },
     {
       "date": "2026-11-20",
-      "count": 14
+      "count": 15
     },
     {
       "date": "2026-11-21",
@@ -51,7 +51,7 @@
     },
     {
       "date": "2026-11-22",
-      "count": 17
+      "count": 20
     },
     {
       "date": "2026-11-23",
@@ -143,17 +143,17 @@
     },
     {
       "date": "2026-12-15",
-      "count": 18
+      "count": 19
     }
   ],
   "magnitude_distribution": [
     {
       "range": "4.5–4.9",
-      "count": 5823
+      "count": 5829
     },
     {
       "range": "5.0–5.9",
-      "count": 1882
+      "count": 1881
     },
     {
       "range": "6.0–6.9",
@@ -165,7 +165,7 @@
     }
   ],
   "weekly_baseline": {
-    "recent_7d": 115,
+    "recent_7d": 116,
     "baseline_median_7d": 140.0,
     "baseline_p90_7d": 222.5,
     "baseline_weeks": 52,
@@ -369,7 +369,7 @@
       },
       {
         "week_start": "2026-11-18",
-        "count": 125
+        "count": 129
       },
       {
         "week_start": "2026-11-25",
@@ -381,7 +381,7 @@
       },
       {
         "week_start": "2026-12-09",
-        "count": 115
+        "count": 116
       }
     ]
   },
@@ -389,12 +389,12 @@
     "hotspots": [
       {
         "id": 8,
-        "count": 1715,
-        "latitude": 4.008,
-        "longitude": 124.96,
+        "count": 1716,
+        "latitude": 4.002,
+        "longitude": 124.961,
         "mean_magnitude": 4.79,
         "max_magnitude": 7.8,
-        "mean_depth_km": 47.4,
+        "mean_depth_km": 47.6,
         "example_place": "Banda Sea"
       },
       {
@@ -419,9 +419,9 @@
       },
       {
         "id": 2,
-        "count": 714,
-        "latitude": -16.166,
-        "longitude": 166.913,
+        "count": 715,
+        "latitude": -16.158,
+        "longitude": 166.912,
         "mean_magnitude": 4.83,
         "max_magnitude": 7.3,
         "mean_depth_km": 43.9,
